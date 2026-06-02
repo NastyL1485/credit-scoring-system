@@ -1,0 +1,30 @@
+/* Обновленный блок для настоящего SVG-логотипа МТУСИ.
+   Замените соответствующие селекторы в src/index.css или вставьте в конец файла. */
+
+.logo-box {
+  min-height: 136px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.16);
+}
+
+.logo-box img {
+  width: 250px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.logo-box span {
+  display: block;
+  margin-top: 8px;
+  color: #372579;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-weight: 700;
+}

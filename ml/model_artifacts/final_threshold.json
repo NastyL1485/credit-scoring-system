@@ -1,0 +1,5 @@
+{
+    "model_name": "XGB_n=300_depth=5_lr=0.03_sub=0.8_col=0.8",
+    "family": "XGBoost",
+    "threshold": 0.6500000000000001
+}
